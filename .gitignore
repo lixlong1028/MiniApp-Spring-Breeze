@@ -47,8 +47,7 @@ build/
 .cloud/
 .tencent/
 
-# CodeBuddy 本地配置（不应提交）
-.codebuddy/
+
 
 # 忽略 spec/AI2AI 下的文档（由 AI 维护，但通常需要提交）
 # spec/AI2AI/
