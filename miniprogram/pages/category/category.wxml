@@ -1,0 +1,31 @@
+<!-- 二级分类页 -->
+<view class="container">
+  <!-- 分类描述 -->
+  <view class="header">
+    <text class="header-emoji">{{category.emoji}}</text>
+    <text class="header-desc">{{categoryName}}，你想试试哪个？</text>
+  </view>
+
+  <!-- 二级选项网格 -->
+  <view class="sub-grid">
+    <view
+      wx:for="{{subCategories}}"
+      wx:key="id"
+      class="sub-card fade-in"
+      style="animation-delay: {{index * 0.08}}s; background-color: {{category.color}}15; border-color: {{category.color}}30;"
+      data-id="{{item.id}}"
+      bindtap="onTapSubCategory"
+    >
+      <text class="sub-emoji">{{item.emoji}}</text>
+      <text class="sub-name">{{item.name}}</text>
+    </view>
+  </view>
+
+  <!-- 换一批按钮 -->
+  <view class="refresh-wrap">
+    <view class="refresh-btn" bindtap="onTapRefresh">
+      <text class="refresh-icon">🔄</text>
+      <text class="refresh-text">换一批</text>
+    </view>
+  </view>
+</view>

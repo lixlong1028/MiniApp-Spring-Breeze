@@ -1,0 +1,37 @@
+<!-- 首页 - 一级选项 -->
+<view class="container">
+  <!-- 顶部标语 -->
+  <view class="header">
+    <view class="title-wrap">
+      <text class="title">春风知我意</text>
+      <text class="subtitle">{{motto}}</text>
+    </view>
+  </view>
+
+  <!-- 选项卡片列表 -->
+  <view class="category-list">
+    <view
+      wx:for="{{categories}}"
+      wx:key="id"
+      class="category-card fade-in"
+      style="animation-delay: {{index * 0.08}}s; background-color: {{item.color}}20; border-color: {{item.color}}50;"
+      data-id="{{item.id}}"
+      bindtap="onTapCategory"
+    >
+      <view class="card-emoji">{{item.emoji}}</view>
+      <view class="card-info">
+        <text class="card-name">{{item.name}}</text>
+        <text class="card-count">{{item.subCategories.length}} 个选择</text>
+      </view>
+      <view class="card-arrow" style="color: {{item.color}};">›</view>
+    </view>
+  </view>
+
+  <!-- 换一批按钮 -->
+  <view class="refresh-wrap">
+    <view class="refresh-btn" bindtap="onTapRefresh">
+      <text class="refresh-icon">🔄</text>
+      <text class="refresh-text">换一批</text>
+    </view>
+  </view>
+</view>

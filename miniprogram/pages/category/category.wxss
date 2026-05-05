@@ -1,0 +1,91 @@
+/* 二级分类页样式 */
+.container {
+  min-height: 100vh;
+  padding: 40rpx 32rpx;
+  padding-bottom: calc(40rpx + env(safe-area-inset-bottom));
+}
+
+/* 顶部 */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50rpx;
+  padding-top: 20rpx;
+}
+
+.header-emoji {
+  font-size: 80rpx;
+  margin-bottom: 16rpx;
+}
+
+.header-desc {
+  font-size: 30rpx;
+  color: #666;
+}
+
+/* 二级选项网格 */
+.sub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24rpx;
+}
+
+.sub-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48rpx 24rpx;
+  border-radius: 24rpx;
+  border: 2rpx solid;
+  opacity: 0;
+  transition: transform 0.2s ease;
+}
+
+.sub-card:active {
+  transform: scale(0.95);
+}
+
+.sub-emoji {
+  font-size: 64rpx;
+  margin-bottom: 16rpx;
+}
+
+.sub-name {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: #333;
+}
+
+/* 换一批按钮 */
+.refresh-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 60rpx;
+}
+
+.refresh-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20rpx 48rpx;
+  background-color: #7BC67E15;
+  border-radius: 40rpx;
+  border: 2rpx solid #7BC67E30;
+}
+
+.refresh-btn:active {
+  background-color: #7BC67E25;
+}
+
+.refresh-icon {
+  font-size: 32rpx;
+  margin-right: 10rpx;
+}
+
+.refresh-text {
+  font-size: 28rpx;
+  color: #7BC67E;
+  font-weight: 500;
+}

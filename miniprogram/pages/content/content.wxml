@@ -1,0 +1,46 @@
+<!-- 三级内容页 -->
+<view class="container">
+  <!-- 加载状态 -->
+  <view class="loading-wrap" wx:if="{{loading}}">
+    <view class="loading-dots">
+      <view class="dot dot1"></view>
+      <view class="dot dot2"></view>
+      <view class="dot dot3"></view>
+    </view>
+    <text class="loading-text">春风正在为你带来灵感...</text>
+  </view>
+
+  <!-- 内容展示 -->
+  <view class="content-wrap" wx:if="{{!loading && content}}">
+    <!-- 内容卡片 -->
+    <view class="content-card fade-in">
+      <text class="content-text">{{content}}</text>
+    </view>
+
+    <!-- 操作按钮组 -->
+    <view class="action-group">
+      <view class="action-btn regenerate" bindtap="onTapRegenerate">
+        <text class="action-icon">✨</text>
+        <text class="action-label">再来一个</text>
+      </view>
+      <view class="action-btn home" bindtap="onTapGoHome">
+        <text class="action-icon">🏠</text>
+        <text class="action-label">回首页</text>
+      </view>
+    </view>
+
+    <!-- 底部提示 -->
+    <view class="footer-hint">
+      <text class="hint-text">每次点击"再来一个"都会生成全新的内容哦~</text>
+    </view>
+  </view>
+
+  <!-- 错误状态 -->
+  <view class="error-wrap" wx:if="{{!loading && error}}">
+    <text class="error-emoji">😵</text>
+    <text class="error-text">{{errorMsg || '春风迷路了，请稍后再试'}}</text>
+    <view class="retry-btn" bindtap="onTapRetry">
+      <text class="retry-text">重新尝试</text>
+    </view>
+  </view>
+</view>
